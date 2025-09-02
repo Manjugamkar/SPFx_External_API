@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "20.18.3",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "external-api",
+    "libraryId": "c2fb9276-469b-4cc6-8a86-62895d3fb56b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ExternalAPI",
+    "solutionShortDescription": "ExternalAPI description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
